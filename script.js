@@ -4,46 +4,5 @@ fr:{aboutNav:"À propos",patientsNav:"Pour les patients",therapistsNav:"Pour les
 ar:{aboutNav:"عن التطبيق",patientsNav:"للمرضى",therapistsNav:"لأخصائيي العلاج",howNav:"كيف يعمل",faqNav:"الأسئلة الشائعة",download:"تحميل التطبيق",eyebrow:"✳ تعافيك، خطوة كل يوم",heroTitle:'اجعل كل خطوة في رحلة تعافيك <em>مهمة.</em>',heroText:"طريقة أبسط لمساعدة أخصائيي العلاج الطبيعي على توجيه التمارين المنزلية ومساعدة المرضى على الالتزام بها بين الجلسات.",explore:"اكتشف التطبيق ←",seeHow:"اكتشف كيف يعمل ←",note:"تعزيز التواصل بين العيادة والمنزل.",welcome:"مرحباً بعودتك",plan:"خطة التعافي",weekly:"التقدم الأسبوعي",habit:"أنت تبني عادة جيدة",today:"تمارين اليوم",ex1:"تحريك الكتف",ex2:"الدوران الخارجي",ex3:"تمدد لطيف",routine:"✓ روتين يومي",consistency:"✦ الاستمرارية مهمة",mockCaption:"معاينة توضيحية — ليست لقطات شاشة حقيقية",aboutKicker:"تعرّف على DAILYREHAB",aboutTitle:"لا تنتهي إعادة التأهيل عند مغادرة العيادة.",aboutText:"تُبنى النتائج من خلال خطوات صغيرة تتكرر مع الوقت. يقرّب DailyRehab إرشادات التمارين ومتابعة التقدم من الحياة اليومية، مع إبقاء أخصائي العلاج الطبيعي في قلب الرعاية.",forPatients:"للمرضى",patientTitle:"مارس تمارينك المنزلية بثقة أكبر.",patientText:"نظّم تمارينك الموصوفة واعرف ما عليك القيام به بين المواعيد وفق وتيرتك.",yourPlan:"خطتك",oneExercise:"تمرين واحد في كل مرة.",instructions:"اتبع تعليماتك",track:"تابع جلساتك",p1:"تمارينك في مكان واحد",p1s:"الوصول إلى البرنامج الذي يشاركه معك الأخصائي.",p2:"تفاصيل واضحة للتمارين",p2s:"راجع التعليمات والتكرارات والمجموعات.",p3:"متابعة تقدمك",p3s:"احتفظ بسجل جلسات إعادة التأهيل المكتملة.",forTherapists:"لأخصائيي العلاج الطبيعي",therapistTitle:"حافظ على ارتباط مرضاك بخطة علاجهم.",therapistText:"شارك برامج تمارين منزلية منظمة وتابع نشاط المرضى خارج غرفة العلاج.",t1:"تنظيم ملفات المرضى",t1s:"الوصول إلى معلومات المرضى المرتبطين.",t2:"وصف جلسات منزلية",t2s:"أنشئ جلسات تمارين بمعايير واضحة.",t3:"مراجعة نشاط المرضى",t3s:"اطّلع على التقدم المسجل والجلسات المكتملة.",overview:"نظرة عامة على المرضى",connected:"المرضى المرتبطون بك",howKicker:"كيف يعمل",howTitle:"مسار بسيط من وصف التمارين إلى متابعة التقدم.",howText:"صُمم لتسهيل متابعة التمارين المنزلية.",s1:"الربط",s1p:"يرتبط المريض والأخصائي عبر DailyRehab.",s2:"وصف التمارين",s2p:"يُعد الأخصائي برنامجاً للتمارين المنزلية.",s3:"الممارسة",s3p:"يتبع المريض التعليمات ويكمل الجلسات.",s4:"متابعة التقدم",s4p:"تساعد الجلسات المكتملة على متابعة النشاط المنزلي.",faqKicker:"معلومات مفيدة",faqTitle:"بعض الأسئلة والإجابات.",faqText:"تعرّف أكثر على DailyRehab ودوره في دعم إعادة التأهيل المنزلي.",q1:"ما هو DailyRehab؟",a1:"DailyRehab تطبيق يساعد أخصائيي العلاج الطبيعي على مشاركة برامج التمارين المنزلية ومساعدة المرضى على متابعتها وتسجيلها.",q2:"من يمكنه استخدام التطبيق؟",a2:"صُمم DailyRehab للأخصائيين ومرضاهم، وتظهر لكل مستخدم الميزات المناسبة لدوره.",q3:"هل يعوض التطبيق المواعيد مع الأخصائي؟",a3:"لا. يساعد DailyRehab في التمارين المنزلية ولا يعوض التقييم المهني أو الرعاية الحضورية.",q4:"أين يمكن تحميل DailyRehab؟",a4:"زر صفحة التحميل للاطلاع على إصدار Android عند توفره.",ctaKicker:"اتخذ الخطوة التالية",ctaTitle:"امنح التقدم مساحة كل يوم.",ctaText:"اكتشف نهجاً أكثر ترابطاً لإعادة التأهيل المنزلي.",ctaButton:"اكتشف DailyRehab ←",footerText:"نساعد على جعل إعادة التأهيل المنزلي جزءاً من الحياة اليومية.",exploreFoot:"استكشف",infoFoot:"معلومات",privacy:"سياسة الخصوصية",terms:"شروط الاستخدام",contactFoot:"اتصل بنا",socialNote:"ستضاف روابط التواصل عند توفر الحسابات الرسمية.",rights:"جميع الحقوق محفوظة.",contactKicker:"تواصل معنا",contactTitle:"يسعدنا أن نسمع منك.",contactText:"هل لديك سؤال أو ملاحظة أو تحتاج إلى المساعدة؟ أرسل لنا رسالة.",formName:"اسمك",formEmail:"البريد الإلكتروني",formMessage:"الرسالة",formConsent:"أوافق على استخدام بياناتي للرد على رسالتي.",formSend:"إرسال الرسالة ←",formPrivacy:"يرجى عدم تضمين السجلات الطبية أو المعلومات الصحية الحساسة.",contactFormLink:"نموذج التواصل"}
 };
 const select=document.querySelector("#language"),menu=document.querySelector(".menu"),links=document.querySelector(".navlinks");
-function showRtlLayoutDiagnostics(){
-  let panel=document.getElementById("rtl-layout-diagnostics");
-  if(!panel){
-    panel=document.createElement("pre");
-    panel.id="rtl-layout-diagnostics";
-    panel.style.cssText="position:fixed;z-index:2147483647;bottom:8px;left:0;right:0;width:100%;max-width:100vw;max-height:42vh;overflow-y:auto;overflow-x:hidden;background:#111;color:#9f9;font:12px/1.4 monospace;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere;direction:ltr;text-align:left;border:2px solid #f90;box-sizing:border-box;margin:0";
-    document.documentElement.appendChild(panel);
-  }
-  const vw=document.documentElement.clientWidth;
-  const doc=document.documentElement;
-  const all=[...document.querySelectorAll("body *")].filter(el=>el!==panel&&!panel.contains(el));
-  const candidates=all.map(el=>{
-    const r=el.getBoundingClientRect(),cs=getComputedStyle(el);
-    return {el,r,cs};
-  }).filter(x=>x.cs.position!=="fixed"&&x.cs.position!=="absolute"&&(x.r.width>vw+2||x.r.left < -2||x.r.right>vw+2||x.el.scrollWidth>x.el.clientWidth+3))
-    .sort((a,b)=>Math.max(b.r.width-vw,b.r.right-vw,-b.r.left,b.el.scrollWidth-b.el.clientWidth)-Math.max(a.r.width-vw,a.r.right-vw,-a.r.left,a.el.scrollWidth-a.el.clientWidth)).slice(0,8);
-  const fmt=x=>Math.round(x);
-  const rows=candidates.map(x=>{
-    const e=x.el;
-    const name=e.tagName.toLowerCase()+(typeof e.className==="string"&&e.className.trim()?"."+e.className.trim().replace(/\\s+/g,".").slice(0,65):"");
-    return name+" | left:"+fmt(x.r.left)+" right:"+fmt(x.r.right)+" w:"+fmt(x.r.width)+" sw:"+e.scrollWidth+" cw:"+e.clientWidth+" pos:"+x.cs.position;
-  });
-  panel.textContent=[
-    "RTL MOBILE DIAGNOSTICS",
-    "viewport width: "+vw,
-    "window.innerWidth: "+window.innerWidth,
-    "visualViewport width: "+(window.visualViewport?window.visualViewport.width:"unavailable"),
-    "devicePixelRatio: "+window.devicePixelRatio,
-    "screen.width: "+screen.width,
-    "window.scrollX: "+window.scrollX,
-    "html scrollLeft: "+doc.scrollLeft,
-    "html rect: left "+fmt(doc.getBoundingClientRect().left)+" right "+fmt(doc.getBoundingClientRect().right)+" width "+fmt(doc.getBoundingClientRect().width),
-    "body rect: left "+fmt(document.body.getBoundingClientRect().left)+" right "+fmt(document.body.getBoundingClientRect().right)+" width "+fmt(document.body.getBoundingClientRect().width),
-    "direct body children: "+[...document.body.children].map(el=>el.tagName.toLowerCase()+"."+String(el.className||"").trim().replace(/\\s+/g,".")+" ["+fmt(el.getBoundingClientRect().left)+".."+fmt(el.getBoundingClientRect().right)+"]").join(" ; "),
-    "html client/scroll: "+doc.clientWidth+" / "+doc.scrollWidth,
-    "body client/scroll: "+document.body.clientWidth+" / "+document.body.scrollWidth,
-    "html dir: "+doc.dir,
-    "Overflow candidates (panel excluded; fixed/absolute excluded):",
-    ...(rows.length?rows:["none found"])
-  ].join("\n");
-}
-function applyLanguage(lang){const safeLang=Object.prototype.hasOwnProperty.call(dict,lang)?lang:"en";const d=dict[safeLang];document.documentElement.lang=safeLang;document.documentElement.dir=safeLang==="ar"?"rtl":"ltr";if(safeLang==="ar"&&window.matchMedia("(max-width:760px)").matches){setTimeout(showRtlLayoutDiagnostics,100)}else{document.getElementById("rtl-layout-diagnostics")?.remove()}document.querySelectorAll("[data-i]").forEach(el=>{const v=d[el.dataset.i];if(v!==undefined)el.innerHTML=v});select.value=safeLang;requestAnimationFrame(()=>{document.documentElement.scrollLeft=0;document.body.scrollLeft=0;});try{localStorage.setItem("dailyrehab-language",safeLang)}catch(e){}}
+function applyLanguage(lang){const safeLang=Object.prototype.hasOwnProperty.call(dict,lang)?lang:"en";const d=dict[safeLang];document.documentElement.lang=safeLang;document.documentElement.dir=safeLang==="ar"?"rtl":"ltr";document.getElementById("rtl-layout-diagnostics")?.remove();document.querySelectorAll("[data-i]").forEach(el=>{const v=d[el.dataset.i];if(v!==undefined)el.innerHTML=v});select.value=safeLang;requestAnimationFrame(()=>{document.documentElement.scrollLeft=0;document.body.scrollLeft=0;});try{localStorage.setItem("dailyrehab-language",safeLang)}catch(e){}}
 let initial="en";try{initial=localStorage.getItem("dailyrehab-language")||"en"}catch(e){}applyLanguage(initial);select.addEventListener("change",e=>applyLanguage(e.target.value));menu.addEventListener("click",()=>{const open=links.classList.toggle("open");menu.setAttribute("aria-expanded",String(open))});links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{links.classList.remove("open");menu.setAttribute("aria-expanded","false")}));document.querySelector("#year").textContent=new Date().getFullYear();
