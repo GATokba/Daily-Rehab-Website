@@ -9,7 +9,7 @@ function showRtlLayoutDiagnostics(){
   if(!panel){
     panel=document.createElement("pre");
     panel.id="rtl-layout-diagnostics";
-    panel.style.cssText="position:fixed;z-index:2147483647;bottom:8px;left:8px;right:8px;max-height:42vh;overflow:auto;background:#111;color:#9f9;font:12px/1.4 monospace;padding:10px;white-space:pre-wrap;direction:ltr;text-align:left;border:2px solid #f90;border-radius:8px;box-sizing:border-box;margin:0";
+    panel.style.cssText="position:fixed;z-index:2147483647;bottom:8px;left:0;right:0;width:100%;max-width:100vw;max-height:42vh;overflow-y:auto;overflow-x:hidden;background:#111;color:#9f9;font:12px/1.4 monospace;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere;direction:ltr;text-align:left;border:2px solid #f90;box-sizing:border-box;margin:0";
     document.documentElement.appendChild(panel);
   }
   const vw=document.documentElement.clientWidth;
@@ -36,7 +36,7 @@ function showRtlLayoutDiagnostics(){
     "html dir: "+doc.dir,
     "Overflow candidates (panel excluded; fixed/absolute excluded):",
     ...(rows.length?rows:["none found"])
-  ].join("\\n");
+  ].join("\n");
 }
 function applyLanguage(lang){const safeLang=Object.prototype.hasOwnProperty.call(dict,lang)?lang:"en";const d=dict[safeLang];document.documentElement.lang=safeLang;document.documentElement.dir=safeLang==="ar"?"rtl":"ltr";const savedY=window.scrollY;requestAnimationFrame(()=>{window.scrollTo({left:0,top:savedY,behavior:"instant"});document.documentElement.scrollLeft=0;document.body.scrollLeft=0;requestAnimationFrame(()=>{window.scrollTo({left:0,top:savedY,behavior:"instant"});document.documentElement.scrollLeft=0;document.body.scrollLeft=0;});});if(safeLang==="ar"&&window.matchMedia("(max-width:760px)").matches){setTimeout(showRtlLayoutDiagnostics,100)}else{document.getElementById("rtl-layout-diagnostics")?.remove()}document.querySelectorAll("[data-i]").forEach(el=>{const v=d[el.dataset.i];if(v!==undefined)el.innerHTML=v});select.value=safeLang;requestAnimationFrame(()=>{document.documentElement.scrollLeft=0;document.body.scrollLeft=0;});try{localStorage.setItem("dailyrehab-language",safeLang)}catch(e){}}
 let initial="en";try{initial=localStorage.getItem("dailyrehab-language")||"en"}catch(e){}applyLanguage(initial);select.addEventListener("change",e=>applyLanguage(e.target.value));menu.addEventListener("click",()=>{const open=links.classList.toggle("open");menu.setAttribute("aria-expanded",String(open))});links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{links.classList.remove("open");menu.setAttribute("aria-expanded","false")}));document.querySelector("#year").textContent=new Date().getFullYear();
