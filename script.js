@@ -6,10 +6,37 @@ ar:{aboutNav:"عن التطبيق",patientsNav:"للمرضى",therapistsNav:"ل�
 const select=document.querySelector("#language"),menu=document.querySelector(".menu"),links=document.querySelector(".navlinks");
 function showRtlLayoutDiagnostics(){
   let panel=document.getElementById("rtl-layout-diagnostics");
-  if(!panel){panel=document.createElement("pre");panel.id="rtl-layout-diagnostics";panel.style.cssText="position:fixed;z-index:99999;bottom:8px;left:8px;right:8px;max-height:38vh;overflow:auto;background:#111;color:#9f9;font:12px/1.4 monospace;padding:10px;white-space:pre-wrap;direction:ltr;text-align:left;border:2px solid #f90;border-radius:8px";document.body.appendChild(panel)}
+  if(!panel){
+    panel=document.createElement("pre");
+    panel.id="rtl-layout-diagnostics";
+    panel.style.cssText="position:fixed;z-index:2147483647;bottom:8px;left:8px;right:8px;max-height:42vh;overflow:auto;background:#111;color:#9f9;font:12px/1.4 monospace;padding:10px;white-space:pre-wrap;direction:ltr;text-align:left;border:2px solid #f90;border-radius:8px;box-sizing:border-box;margin:0";
+    document.documentElement.appendChild(panel);
+  }
   const vw=document.documentElement.clientWidth;
-  const candidates=[...document.querySelectorAll("body *")].map(el=>({el,r:el.getBoundingClientRect()})).filter(x=>x.r.width>vw+2||x.r.left < -2||x.r.right>vw+2).sort((a,b)=>Math.max(b.r.width,b.r.right-vw,-b.r.left)-Math.max(a.r.width,a.r.right-vw,-a.r.left)).slice(0,5);
-  panel.textContent="RTL LAYOUT DEBUG\\nviewport: "+vw+"\\nhtml client/scroll: "+document.documentElement.clientWidth+" / "+document.documentElement.scrollWidth+"\\nbody client/scroll: "+document.body.clientWidth+" / "+document.body.scrollWidth+"\\nwindow.scrollX: "+window.scrollX+"\\nLargest out-of-bounds elements:\\n"+(candidates.map(x=>x.el.tagName.toLowerCase()+"."+String(x.el.className).slice(0,55)+" left="+Math.round(x.r.left)+" right="+Math.round(x.r.right)+" width="+Math.round(x.r.width)).join("\\n")||"none");
+  const doc=document.documentElement;
+  const all=[...document.querySelectorAll("body *")].filter(el=>el!==panel&&!panel.contains(el));
+  const candidates=all.map(el=>{
+    const r=el.getBoundingClientRect(),cs=getComputedStyle(el);
+    return {el,r,cs};
+  }).filter(x=>x.cs.position!=="fixed"&&x.cs.position!=="absolute"&&(x.r.width>vw+2||x.r.left < -2||x.r.right>vw+2||x.el.scrollWidth>x.el.clientWidth+3))
+    .sort((a,b)=>Math.max(b.r.width-vw,b.r.right-vw,-b.r.left,b.el.scrollWidth-b.el.clientWidth)-Math.max(a.r.width-vw,a.r.right-vw,-a.r.left,a.el.scrollWidth-a.el.clientWidth)).slice(0,8);
+  const fmt=x=>Math.round(x);
+  const rows=candidates.map(x=>{
+    const e=x.el;
+    const name=e.tagName.toLowerCase()+(typeof e.className==="string"&&e.className.trim()?"."+e.className.trim().replace(/\\s+/g,".").slice(0,65):"");
+    return name+" | left:"+fmt(x.r.left)+" right:"+fmt(x.r.right)+" w:"+fmt(x.r.width)+" sw:"+e.scrollWidth+" cw:"+e.clientWidth+" pos:"+x.cs.position;
+  });
+  panel.textContent=[
+    "RTL MOBILE DIAGNOSTICS",
+    "viewport width: "+vw,
+    "window.innerWidth: "+window.innerWidth,
+    "window.scrollX: "+window.scrollX,
+    "html client/scroll: "+doc.clientWidth+" / "+doc.scrollWidth,
+    "body client/scroll: "+document.body.clientWidth+" / "+document.body.scrollWidth,
+    "html dir: "+doc.dir,
+    "Overflow candidates (panel excluded; fixed/absolute excluded):",
+    ...(rows.length?rows:["none found"])
+  ].join("\\n");
 }
 function applyLanguage(lang){const safeLang=Object.prototype.hasOwnProperty.call(dict,lang)?lang:"en";const d=dict[safeLang];document.documentElement.lang=safeLang;document.documentElement.dir=safeLang==="ar"?"rtl":"ltr";const savedY=window.scrollY;requestAnimationFrame(()=>{window.scrollTo({left:0,top:savedY,behavior:"instant"});document.documentElement.scrollLeft=0;document.body.scrollLeft=0;requestAnimationFrame(()=>{window.scrollTo({left:0,top:savedY,behavior:"instant"});document.documentElement.scrollLeft=0;document.body.scrollLeft=0;});});if(safeLang==="ar"&&window.matchMedia("(max-width:760px)").matches){setTimeout(showRtlLayoutDiagnostics,100)}else{document.getElementById("rtl-layout-diagnostics")?.remove()}document.querySelectorAll("[data-i]").forEach(el=>{const v=d[el.dataset.i];if(v!==undefined)el.innerHTML=v});select.value=safeLang;requestAnimationFrame(()=>{document.documentElement.scrollLeft=0;document.body.scrollLeft=0;});try{localStorage.setItem("dailyrehab-language",safeLang)}catch(e){}}
 let initial="en";try{initial=localStorage.getItem("dailyrehab-language")||"en"}catch(e){}applyLanguage(initial);select.addEventListener("change",e=>applyLanguage(e.target.value));menu.addEventListener("click",()=>{const open=links.classList.toggle("open");menu.setAttribute("aria-expanded",String(open))});links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{links.classList.remove("open");menu.setAttribute("aria-expanded","false")}));document.querySelector("#year").textContent=new Date().getFullYear();
